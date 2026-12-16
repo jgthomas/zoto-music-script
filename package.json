@@ -31,7 +31,7 @@
     "typescript-eslint": "^8.75.0"
   },
   "dependencies": {
-    "music-metadata": "^13.3.0"
+    "music-metadata": "^13.4.0"
   },
   "overrides": {
     "minimatch@^10.0.0": "^11.0.4"
