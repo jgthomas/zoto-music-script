@@ -28,7 +28,7 @@
     "knip": "^6.56.0",
     "prettier": "^3.10.3",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "dependencies": {
     "music-metadata": "^13.5.1"
